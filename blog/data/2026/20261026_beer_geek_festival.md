@@ -1,5 +1,5 @@
 ---
-title: Beer Geek Festival 2026 出店ブルワリーまとめ
+title: Beer Geek Festival 2026 出店ブルワリー一覧
 date: 2026-10-26
 updatedAt: 2026-10-28
 tags: クラフトビール, ビール, イベント, メモ
