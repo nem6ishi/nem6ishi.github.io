@@ -29,7 +29,7 @@ tags: 医療, 鎖骨遠位端骨折, 怪我, リハビリ
 
 ### 体へのダメージ（どこがどう傷むか）
 
-![鎖骨遠位端骨折と周囲組織の模式図](/images/blog/2026/20261204_clavicle_fracture_recovery_guide/clavicle_damage_diagram.svg)
+<img src="/images/blog/2026/20261204_clavicle_fracture_recovery_guide/clavicle_damage_diagram.svg" alt="鎖骨遠位端骨折と周囲組織の模式図" class="full-width" />
 
 | 部位 | 受けるダメージ |
 | :--- | :--- |
