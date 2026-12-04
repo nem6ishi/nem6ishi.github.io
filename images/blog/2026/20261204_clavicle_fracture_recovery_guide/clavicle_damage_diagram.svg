@@ -1,14 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" role="img" aria-label="鎖骨遠位端骨折と周囲組織の模式図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480" role="img" aria-label="鎖骨遠位端骨折と周囲組織の模式図">
   <defs>
     <style>
-      .title { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 16px; font-weight: 700; fill: #1e293b; }
-      .subtitle { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 11.5px; fill: #64748b; }
-      .label-title { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 12.5px; font-weight: 700; fill: #1e293b; }
-      .label-sub { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 11px; fill: #475569; }
-      .label-alert { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 12.5px; font-weight: 700; fill: #dc2626; }
-      .label-force { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 11px; font-weight: 700; fill: #b91c1c; }
-      .leader { stroke: #64748b; stroke-width: 1.3; fill: none; }
-      .leader-red { stroke: #dc2626; stroke-width: 1.6; fill: none; }
+      .title { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 17px; font-weight: 700; fill: #1e293b; }
+      .subtitle { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 12px; fill: #64748b; }
+      .label-title { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .label-sub { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 12px; fill: #475569; }
+      .label-muted { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 11px; font-weight: 600; fill: #64748b; }
+      .label-alert { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 13.5px; font-weight: 700; fill: #dc2626; }
+      .label-force { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 12px; font-weight: 700; fill: #b91c1c; }
+      .leader { stroke: #64748b; stroke-width: 1.4; fill: none; }
+      .leader-halo { stroke: #f8fafc; stroke-width: 4.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .leader-red { stroke: #dc2626; stroke-width: 1.7; fill: none; }
     </style>
     <marker id="arrow-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
@@ -24,155 +26,160 @@
   </defs>
 
   <!-- Card Background -->
-  <rect x="4" y="4" width="812" height="462" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="4" y="4" width="812" height="472" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
 
   <!-- Header -->
   <text x="410" y="34" text-anchor="middle" class="title">鎖骨遠位端骨折と周囲組織の模式図（前面イメージ）</text>
-  <text x="410" y="54" text-anchor="middle" class="subtitle">◀ 内側（胸の中央） ──────────────────── 外側（肩関節） ▶</text>
+  <text x="425" y="55" text-anchor="middle" class="subtitle">◀ 内側（胸の中央） ──────────────────── 外側（肩関節） ▶</text>
 
-  <!-- Subtle Anatomy Backdrop -->
-  <!-- Lung (behind ribs/clavicle) -->
-  <path d="M 248 210 C 265 162, 345 158, 385 208 C 415 246, 422 330, 408 386 L 248 386 Z"
+  <!-- Lung (behind ribs & medial clavicle) -->
+  <path d="M 248 206 C 266 176, 336 176, 372 214 C 398 242, 408 312, 396 364 L 248 364 Z"
         fill="#bae6fd" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="5,3"/>
 
-  <!-- Subtle Ribs (1st-3rd) -->
-  <g fill="none" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round" opacity="0.55">
-    <path d="M 242 225 Q 325 215, 412 248"/>
-    <path d="M 242 268 Q 332 258, 430 294"/>
-    <path d="M 242 314 Q 338 306, 442 344"/>
+  <!-- Subtle Ribs (1st-3rd, 1st rib attached at manubrium) -->
+  <g fill="none" stroke="#cbd5e1" stroke-width="9.5" stroke-linecap="round" opacity="0.55">
+    <path d="M 244 206 Q 320 198, 400 228"/>
+    <path d="M 244 248 Q 328 240, 420 274"/>
+    <path d="M 244 294 Q 334 286, 434 324"/>
   </g>
 
   <!-- Muscle silhouettes (Trapezius/SCM above, Deltoid lateral) -->
-  <path d="M 285 95 C 325 112, 390 132, 465 142 L 455 162 C 380 155, 315 142, 260 155 Z"
+  <path d="M 282 96 C 324 114, 386 132, 456 142 L 448 162 C 376 154, 314 142, 260 156 Z"
         fill="#fda4af" fill-opacity="0.28" stroke="#fb7185" stroke-width="1" stroke-dasharray="4,3"/>
-  <path d="M 555 158 C 608 164, 646 198, 650 256 C 652 296, 636 334, 614 352 C 602 310, 594 260, 560 218 Z"
+  <path d="M 556 160 C 606 166, 642 200, 646 254 C 648 294, 634 330, 614 348 C 602 308, 594 260, 562 218 Z"
         fill="#fda4af" fill-opacity="0.28" stroke="#fb7185" stroke-width="1" stroke-dasharray="4,3"/>
 
   <!-- Scapula (posterior silhouette) -->
-  <path d="M 468 205 L 575 182 L 585 258 L 512 368 L 468 300 Z"
-        fill="#e2e8f0" fill-opacity="0.7" stroke="#94a3b8" stroke-width="1.4"/>
+  <path d="M 468 206 L 575 182 L 584 260 L 516 368 L 468 300 Z"
+        fill="#e2e8f0" fill-opacity="0.72" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="512" y="338" text-anchor="middle" class="label-muted">肩甲骨</text>
 
-  <!-- Subclavian Vessels & Brachial Plexus (passing under clavicle toward arm) -->
+  <!-- Subclavian Vessels & Brachial Plexus -->
   <g fill="none" stroke-linecap="round">
     <!-- Brachial Plexus (Nerve - yellow/amber) -->
-    <path d="M 296 150 C 345 178, 418 198, 488 228 C 522 243, 550 264, 570 294"
+    <path d="M 294 152 C 344 178, 416 198, 488 228 C 522 243, 550 264, 570 294"
           stroke="#eab308" stroke-width="4"/>
     <!-- Subclavian Artery (red) -->
-    <path d="M 272 192 C 334 186, 412 204, 484 236 C 518 251, 545 272, 562 302"
+    <path d="M 270 192 C 332 186, 410 204, 484 236 C 518 251, 545 272, 562 302"
           stroke="#ef4444" stroke-width="4.2"/>
     <!-- Subclavian Vein (blue) -->
-    <path d="M 262 204 C 326 198, 404 216, 476 246 C 512 261, 538 282, 554 312"
+    <path d="M 260 204 C 324 198, 402 216, 476 246 C 512 261, 538 282, 554 312"
           stroke="#3b82f6" stroke-width="4.2"/>
   </g>
 
-  <!-- Sternum (Chest center) -->
-  <path d="M 205 182 L 245 182 L 250 218 L 244 378 L 206 378 L 200 218 Z"
+  <!-- Sternum (Chest center, ends above lower lung margin) -->
+  <path d="M 205 184 L 245 184 L 249 220 L 243 346 L 207 346 L 201 220 Z"
         fill="url(#boneGrad)" stroke="#64748b" stroke-width="1.8"/>
-  <line x1="205" y1="224" x2="245" y2="224" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="204" y1="226" x2="246" y2="226" stroke="#94a3b8" stroke-width="1.2"/>
 
   <!-- Humerus (Upper arm bone) -->
-  <path d="M 572 212 C 594 202, 622 214, 625 240 C 628 260, 620 274, 616 290 L 620 385 L 580 385 L 578 282 C 562 268, 556 226, 572 212 Z"
+  <path d="M 572 212 C 594 202, 622 214, 625 240 C 628 260, 620 274, 616 290 L 620 382 L 580 382 L 578 282 C 562 268, 556 226, 572 212 Z"
         fill="url(#boneGrad)" stroke="#64748b" stroke-width="1.8"/>
 
   <!-- Acromion (Outer roof of scapula) -->
-  <path d="M 552 160 C 578 154, 614 162, 622 180 C 626 190, 612 198, 594 196 L 552 184 Z"
+  <path d="M 556 160 C 582 154, 614 162, 622 180 C 626 190, 612 198, 594 196 L 556 184 Z"
         fill="url(#boneGrad)" stroke="#64748b" stroke-width="1.8"/>
 
-  <!-- Coracoid Process (Hook of scapula) -->
-  <path d="M 484 206 C 482 226, 492 240, 512 240 C 524 240, 530 230, 524 220 C 518 212, 506 212, 498 204 Z"
+  <!-- Coracoid Process (rooted from scapular neck) -->
+  <path d="M 534 206 C 518 206, 496 208, 488 218 C 482 226, 488 238, 504 238 C 518 238, 534 228, 540 218 Z"
         fill="url(#boneGrad)" stroke="#64748b" stroke-width="1.8"/>
+  <text x="520" y="252" text-anchor="middle" class="label-muted">烏口突起</text>
 
-  <!-- Coracoclavicular Ligaments (Trapezoid & Conoid) -->
-  <g>
-    <path d="M 490 164 L 494 214" stroke="#0d9488" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
-    <path d="M 508 168 L 512 218" stroke="#0d9488" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
-    <!-- Strain/tear highlight -->
-    <path d="M 485 188 L 518 194" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="3,2"/>
+  <!-- Coracoclavicular Ligaments (medial band torn/stretched, lateral band attached) -->
+  <g stroke-linecap="round">
+    <!-- Medial band (torn/damaged: upper & lower stumps + tear mark) -->
+    <line x1="488" y1="164" x2="490" y2="179" stroke="#0d9488" stroke-width="5.5" opacity="0.9"/>
+    <line x1="493" y1="197" x2="495" y2="213" stroke="#0d9488" stroke-width="5.5" opacity="0.9"/>
+    <path d="M 483 185 L 491 189 L 486 193 L 498 188" fill="none" stroke="#f59e0b" stroke-width="2.4"/>
+    <!-- Lateral band (stretched/attached to distal fragment) -->
+    <line x1="514" y1="170" x2="516" y2="213" stroke="#0d9488" stroke-width="5.5" opacity="0.85"/>
   </g>
 
-  <!-- Acromioclavicular Ligament -->
-  <rect x="546" y="160" width="16" height="22" rx="4" fill="#14b8a6" fill-opacity="0.7" stroke="#0f766e" stroke-width="1.3"/>
+  <!-- Acromioclavicular Ligament (with clear joint gap) -->
+  <rect x="545" y="160" width="16" height="22" rx="4" fill="#14b8a6" fill-opacity="0.7" stroke="#0f766e" stroke-width="1.3"/>
 
-  <!-- Clavicle: Medial Segment (pulled slightly upward) -->
-  <path d="M 244 188 C 296 172, 376 154, 488 143 L 494 152 L 487 161 L 492 167 C 378 176, 300 192, 246 210 C 238 204, 238 194, 244 188 Z"
+  <!-- Clavicle: Medial Segment (pulled upward) -->
+  <path d="M 244 188 C 296 172, 372 154, 478 142 L 484 152 L 477 161 L 482 167 C 374 176, 300 192, 246 210 C 238 204, 238 194, 244 188 Z"
         fill="url(#boneGrad)" stroke="#334155" stroke-width="2"/>
 
-  <!-- Clavicle: Distal Segment (pulled slightly downward) -->
-  <path d="M 504 156 L 510 164 L 504 173 L 552 178 C 558 175, 558 164, 552 160 L 504 156 Z"
+  <!-- Clavicle: Distal Segment (pulled downward) -->
+  <path d="M 494 156 L 500 164 L 494 174 L 548 179 C 554 176, 554 164, 548 160 L 494 156 Z"
         fill="url(#boneGrad)" stroke="#334155" stroke-width="2"/>
 
   <!-- Fracture Glow & Jagged Crack Highlight -->
-  <circle cx="497" cy="160" r="28" fill="url(#fractureGlow)"/>
-  <path d="M 493 138 L 501 151 L 492 161 L 501 176" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="487" cy="159" r="28" fill="url(#fractureGlow)"/>
+  <path d="M 483 137 L 491 151 L 482 161 L 491 176" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Force Arrows -->
   <!-- Upward pull on medial segment -->
-  <line x1="448" y1="142" x2="448" y2="112" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arrow-red)"/>
-  <text x="440" y="106" text-anchor="end" class="label-force">↑ 筋肉で上へ引かれる</text>
+  <line x1="440" y1="142" x2="440" y2="112" stroke="#dc2626" stroke-width="2.3" marker-end="url(#arrow-red)"/>
+  <text x="432" y="106" text-anchor="end" class="label-force">↑ 筋肉で上へ引かれる</text>
 
   <!-- Downward pull on distal/arm -->
-  <line x1="600" y1="264" x2="600" y2="306" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arrow-red)"/>
-  <text x="642" y="294" text-anchor="start" class="label-force">↓ 腕の重みで</text>
-  <text x="642" y="309" text-anchor="start" class="label-force">下へ引かれる</text>
+  <line x1="612" y1="268" x2="612" y2="310" stroke="#dc2626" stroke-width="2.3" marker-end="url(#arrow-red)"/>
+  <text x="658" y="294" text-anchor="start" class="label-force">↓ 腕の重みで</text>
+  <text x="658" y="310" text-anchor="start" class="label-force">下へ引かれる</text>
 
   <!-- ================= CALLOUT LABELS ================= -->
 
   <!-- 1. Top-Left: Muscles -->
-  <text x="24" y="102" class="label-title">周囲の筋肉</text>
-  <text x="24" y="118" class="label-sub">僧帽筋・胸鎖乳突筋など</text>
-  <text x="24" y="133" class="label-sub">（打撲・炎症／内側を引く）</text>
-  <polyline points="178,108 265,108 310,124" class="leader"/>
-  <circle cx="310" cy="124" r="3" fill="#64748b"/>
+  <text x="20" y="98" class="label-title">周囲の筋肉</text>
+  <text x="20" y="115" class="label-sub">僧帽筋・胸鎖乳突筋など</text>
+  <text x="20" y="131" class="label-sub">（打撲・炎症／内側を引く）</text>
+  <polyline points="178,104 260,104 306,122" class="leader"/>
+  <circle cx="306" cy="122" r="3" fill="#64748b"/>
 
   <!-- 2. Mid-Left: Sternum -->
-  <text x="24" y="206" class="label-title">胸骨</text>
-  <text x="24" y="222" class="label-sub">（胸の中央）</text>
-  <line x1="92" y1="204" x2="200" y2="204" class="leader"/>
-  <circle cx="200" cy="204" r="3" fill="#64748b"/>
+  <text x="20" y="202" class="label-title">胸骨（胸の中央）</text>
+  <line x1="144" y1="198" x2="201" y2="198" class="leader"/>
+  <circle cx="201" cy="198" r="3" fill="#64748b"/>
 
-  <!-- 3. Lower-Left: Nerves & Vessels -->
-  <text x="24" y="286" class="label-title">鎖骨下の神経・血管</text>
-  <text x="24" y="302" class="label-sub">腕神経叢・鎖骨下動静脈</text>
-  <g transform="translate(24,312)">
+  <!-- 3. Lower-Left: Nerves & Vessels (halo over sternum edge, endpoint directly on artery) -->
+  <text x="20" y="268" class="label-title">鎖骨下の神経・血管</text>
+  <text x="20" y="285" class="label-sub">腕神経叢・鎖骨下動静脈</text>
+  <text x="20" y="301" class="label-sub">（しびれ・冷感に注意）</text>
+  <g transform="translate(20,312)">
     <circle cx="5" cy="4" r="4" fill="#eab308"/><text x="13" y="8" class="label-sub">神経</text>
-    <circle cx="48" cy="4" r="4" fill="#ef4444"/><text x="56" y="8" class="label-sub">動脈</text>
-    <circle cx="91" cy="4" r="4" fill="#3b82f6"/><text x="99" y="8" class="label-sub">静脈</text>
+    <circle cx="52" cy="4" r="4" fill="#ef4444"/><text x="60" y="8" class="label-sub">動脈</text>
+    <circle cx="99" cy="4" r="4" fill="#3b82f6"/><text x="107" y="8" class="label-sub">静脈</text>
   </g>
-  <polyline points="164,284 222,284 378,208" class="leader"/>
-  <circle cx="378" cy="208" r="3" fill="#64748b"/>
+  <polyline points="168,266 190,266 372,199" class="leader-halo"/>
+  <polyline points="168,266 190,266 372,199" class="leader"/>
+  <circle cx="372" cy="199" r="3.2" fill="#ef4444"/>
 
-  <!-- 4. Bottom-Left: Lung -->
-  <text x="24" y="378" class="label-title">肺（鎖骨の奥）</text>
-  <text x="24" y="394" class="label-sub">強いズレ時は気胸に注意</text>
-  <polyline points="160,374 282,374 316,330" class="leader"/>
-  <circle cx="316" cy="330" r="3" fill="#64748b"/>
+  <!-- 4. Bottom-Left: Lung (routed cleanly below sternum y=346) -->
+  <text x="20" y="384" class="label-title">肺（鎖骨の奥）</text>
+  <text x="20" y="401" class="label-sub">強いズレ時は気胸に注意</text>
+  <polyline points="148,380 296,380 318,328" class="leader"/>
+  <circle cx="318" cy="328" r="3" fill="#64748b"/>
 
-  <!-- 5. Top-Right: Distal Fracture Site -->
-  <rect x="526" y="76" width="268" height="44" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.3"/>
-  <text x="538" y="96" class="label-alert">遠位端の骨折部（骨・骨膜）</text>
-  <text x="538" y="112" class="label-sub">強い痛み・出血（血腫）の主因</text>
-  <polyline points="526,98 504,98 498,140" class="leader-red"/>
-  <circle cx="498" cy="140" r="3.5" fill="#dc2626"/>
+  <!-- 5. Top-Right: Distal Fracture Site (tight balanced box) -->
+  <rect x="514" y="72" width="234" height="48" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+  <text x="526" y="93" class="label-alert">遠位端の骨折部（骨・骨膜）</text>
+  <text x="526" y="111" class="label-sub">強い痛み・出血（血腫）の主因</text>
+  <polyline points="514,96 494,96 488,139" class="leader-red"/>
+  <circle cx="488" cy="139" r="3.5" fill="#dc2626"/>
 
-  <!-- 6. Upper-Right: AC Ligament & Acromion -->
-  <text x="646" y="156" class="label-title">肩鎖靭帯・肩峰</text>
-  <text x="646" y="172" class="label-sub">鎖骨と肩甲骨の連結部</text>
-  <polyline points="640,154 576,154 556,164" class="leader"/>
-  <circle cx="556" cy="164" r="3" fill="#64748b"/>
+  <!-- 6. Upper-Right: AC Ligament & Acromion (clears acromion top) -->
+  <text x="646" y="150" class="label-title">肩鎖靭帯・肩峰</text>
+  <text x="646" y="167" class="label-sub">鎖骨と肩甲骨の連結部</text>
+  <polyline points="640,146 574,146 554,162" class="leader"/>
+  <circle cx="554" cy="162" r="3" fill="#64748b"/>
 
   <!-- 7. Mid-Right: Deltoid & Shoulder Joint -->
-  <text x="658" y="218" class="label-title">三角筋・肩関節</text>
-  <text x="658" y="234" class="label-sub">打撲・炎症、固定中の</text>
-  <text x="658" y="249" class="label-sub">拘縮や筋力低下が起きる</text>
-  <line x1="652" y1="216" x2="632" y2="216" class="leader"/>
-  <circle cx="632" cy="216" r="3" fill="#64748b"/>
+  <text x="658" y="212" class="label-title">三角筋・肩関節</text>
+  <text x="658" y="229" class="label-sub">打撲・炎症、固定中の</text>
+  <text x="658" y="245" class="label-sub">拘縮や筋力低下が起きる</text>
+  <line x1="652" y1="210" x2="628" y2="210" class="leader"/>
+  <circle cx="628" cy="210" r="3" fill="#64748b"/>
 
-  <!-- 8. Bottom-Right: Coracoclavicular Ligament -->
-  <text x="496" y="406" class="label-title">烏口鎖骨靭帯（うこうさこつじんたい）</text>
-  <text x="496" y="422" class="label-sub">鎖骨と肩甲骨をつなぐ強い靭帯。傷むとズレやすい</text>
-  <polyline points="490,402 458,402 458,194 492,194" class="leader"/>
-  <circle cx="492" cy="194" r="3.5" fill="#0d9488"/>
+  <!-- 8. Bottom-Right: Coracoclavicular Ligament (straight vertical leader with crisp halo) -->
+  <text x="488" y="416" class="label-title">烏口鎖骨靭帯（うこうさこつじんたい）</text>
+  <text x="488" y="434" class="label-sub">鎖骨と肩甲骨をつなぐ靭帯。傷むとズレやすい</text>
+  <polyline points="482,412 456,412 456,192 486,192" class="leader-halo"/>
+  <polyline points="482,412 456,412 456,192 486,192" class="leader"/>
+  <circle cx="486" cy="192" r="3.5" fill="#0d9488"/>
 
   <!-- Footer Note -->
-  <text x="24" y="448" class="subtitle">※ 解剖学的な位置関係をわかりやすく示した模式図です</text>
+  <text x="20" y="460" class="subtitle">※ 解剖学的な位置関係をわかりやすく示した模式図です</text>
 </svg>
