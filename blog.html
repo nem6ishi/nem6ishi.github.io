@@ -152,7 +152,7 @@
                         `;
                         const tableRows = articles.map(article => {
                             const dateStr = formatDateSimple(article.date);
-                            const updatedStr = article.updatedAt && article.updatedAt !== article.date 
+                            const updatedStr = article.updatedAt && formatDateSimple(article.updatedAt) !== dateStr
                                 ? formatDateSimple(article.updatedAt) : '-';
                             
                             return `
@@ -186,20 +186,30 @@
                     }
                 }
 
+                function parseDateTime(dateString) {
+                    if (!dateString) return 0;
+                    // YYYY-MM-DD のみの場合は JST 00:00:00 として扱い、タイムゾーンによるズレを防ぐ
+                    const normalized = /^\d{4}-\d{2}-\d{2}$/.test(dateString)
+                        ? `${dateString}T00:00:00+09:00`
+                        : dateString;
+                    const time = new Date(normalized).getTime();
+                    return Number.isNaN(time) ? 0 : time;
+                }
+
                 function sortArticles() {
                     let sorted = [...allArticles];
                     sorted.sort((a, b) => {
                         let valA, valB;
                         if (currentSortCol === 'updatedAt') {
-                            valA = a.updatedAt ? new Date(a.updatedAt) : new Date(a.date);
-                            valB = b.updatedAt ? new Date(b.updatedAt) : new Date(b.date);
+                            valA = parseDateTime(a.updatedAt || a.date);
+                            valB = parseDateTime(b.updatedAt || b.date);
                             if (valB - valA === 0) {
-                                valA = new Date(a.date);
-                                valB = new Date(b.date);
+                                valA = parseDateTime(a.date);
+                                valB = parseDateTime(b.date);
                             }
                         } else {
-                            valA = new Date(a.date);
-                            valB = new Date(b.date);
+                            valA = parseDateTime(a.date);
+                            valB = parseDateTime(b.date);
                         }
                         
                         return currentSortDir === 'desc' ? valB - valA : valA - valB;
@@ -222,6 +232,10 @@
             }
 
             function formatDateSimple(dateString) {
+                const match = String(dateString || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+                if (match) {
+                    return `${match[1]}.${match[2]}.${match[3]}`;
+                }
                 const date = new Date(dateString);
                 const year = date.getFullYear();
                 const month = String(date.getMonth() + 1).padStart(2, '0');

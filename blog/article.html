@@ -178,11 +178,18 @@
                     articleTitleElement.textContent = article.title;
                     if (breadcrumbArticleTitleElement) breadcrumbArticleTitleElement.textContent = article.title;
 
-                    articleDateElement.textContent = article.date;
+                    const formatDateOnly = (dateStr) => {
+                        const match = String(dateStr || '').match(/^(\d{4}-\d{2}-\d{2})/);
+                        return match ? match[1] : String(dateStr || '');
+                    };
+
+                    const dateOnly = formatDateOnly(article.date);
+                    articleDateElement.textContent = dateOnly;
                     articleDateElement.datetime = article.date;
                     
-                    if (article.updatedAt && article.updatedAt !== article.date) {
-                        articleUpdatedElement.textContent = article.updatedAt;
+                    const updatedOnly = article.updatedAt ? formatDateOnly(article.updatedAt) : '';
+                    if (updatedOnly && updatedOnly !== dateOnly) {
+                        articleUpdatedElement.textContent = updatedOnly;
                         articleUpdatedElement.datetime = article.updatedAt;
                         articleUpdatedContainer.classList.remove('hidden');
                     }
