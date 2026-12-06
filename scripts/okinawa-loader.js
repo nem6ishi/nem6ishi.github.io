@@ -57,18 +57,29 @@ function renderRestaurants() {
 
         totalVisibleItems += items.length;
 
-        const itemsHtml = items.map(item => `
-            <li class="bg-white border border-gray-100 rounded-lg overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 relative group p-4">
-                <h3 class="text-lg font-bold text-gray-800 mb-2 group-hover:text-blue-600 transition-colors">
-                    ${escapeHtml(item.name)}
+        const itemsHtml = items.map(item => {
+            const isClosed = Boolean(item.closed);
+            const cardClass = isClosed
+                ? 'bg-gray-50 border border-gray-200 rounded-lg overflow-hidden shadow-xs transition-all duration-300 relative group p-4 opacity-70'
+                : 'bg-white border border-gray-100 rounded-lg overflow-hidden shadow-xs hover:shadow-md transition-all duration-300 relative group p-4';
+            const titleClass = isClosed
+                ? 'text-lg font-bold text-gray-500 mb-2 flex items-center flex-wrap gap-2'
+                : 'text-lg font-bold text-gray-800 mb-2 group-hover:text-blue-600 transition-colors';
+
+            return `
+            <li class="${cardClass}">
+                <h3 class="${titleClass}">
+                    <span>${escapeHtml(item.name)}</span>
+                    ${isClosed ? '<span class="inline-block px-2 py-0.5 bg-red-100 text-red-700 text-xs rounded-full font-bold">閉業</span>' : ''}
                 </h3>
                 <div class="flex flex-wrap gap-2 mb-2">
                     ${item.area ? `<span class="inline-block px-3 py-1 bg-gray-100 text-gray-600 text-xs rounded-full font-medium tracking-wide">📍 ${escapeHtml(item.area)}</span>` : ''}
-                    ${item.genre ? `<span class="inline-block px-3 py-1 bg-orange-100 text-orange-700 text-xs rounded-full font-bold">${escapeHtml(item.genre)}</span>` : ''}
-                    ${item.mapUrl ? `<a href="${escapeHtml(item.mapUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block px-3 py-1 bg-blue-50 text-blue-600 hover:bg-blue-100 hover:text-blue-700 text-xs rounded-full font-bold tracking-wide transition-colors">🗺️ Google Maps</a>` : ''}
+                    ${item.genre ? `<span class="inline-block px-3 py-1 ${isClosed ? 'bg-gray-200 text-gray-600' : 'bg-orange-100 text-orange-700'} text-xs rounded-full font-bold">${escapeHtml(item.genre)}</span>` : ''}
+                    ${item.mapUrl ? `<a href="${escapeHtml(item.mapUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block px-3 py-1 ${isClosed ? 'bg-gray-100 text-gray-500 hover:bg-gray-200' : 'bg-blue-50 text-blue-600 hover:bg-blue-100 hover:text-blue-700'} text-xs rounded-full font-bold tracking-wide transition-colors">🗺️ Google Maps</a>` : ''}
                 </div>
             </li>
-        `).join('');
+        `;
+        }).join('');
 
         return `
             <div class="category-section mb-10" data-category="${escapeHtml(cat.id)}">
