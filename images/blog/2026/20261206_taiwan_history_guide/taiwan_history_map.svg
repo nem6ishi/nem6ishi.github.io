@@ -43,8 +43,8 @@
   <text x="410" y="34" text-anchor="middle" class="title">台湾の歴史スポット・地域マップ</text>
   <text x="410" y="54" text-anchor="middle" class="subtitle">各時代の史跡・街並みと現代の主要エリアの位置関係</text>
 
-  <!-- Compass (Top Center-Left Sea) -->
-  <g transform="translate(278, 106)">
+  <!-- Compass (Top Center-Left Sea, aligned to x=280 grid) -->
+  <g transform="translate(280, 106)">
     <circle cx="0" cy="0" r="18" fill="#ffffff" fill-opacity="0.85" stroke="#cbd5e1" stroke-width="1"/>
     <polygon points="0,-13 4,2 0,-1 -4,2" fill="#0f172a"/>
     <polygon points="0,13 4,2 0,5 -4,2" fill="#cbd5e1"/>
@@ -102,7 +102,7 @@
   <g transform="translate(22, 76)">
     <rect x="0" y="0" width="212" height="44" rx="8" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,2"/>
     <text x="10" y="17" class="island-label">※ 離島：金門・馬祖（大陸沿岸）</text>
-    <text x="10" y="33" class="city-sub">冷戦の最前線（戒厳令は1992年まで）</text>
+    <text x="10" y="33" class="city-sub">冷戦の最前線（戒厳令〜1992年）</text>
   </g>
 
   <!-- ================= LEADER LINES (Halo + Line) ================= -->
@@ -114,13 +114,13 @@
     <polyline points="326,393 292,442 234,442"/>
     <polyline points="337,438 292,512 234,512"/>
     <!-- Right side -->
-    <polyline points="497,135 546,120 582,120"/>
-    <polyline points="464,130 520,114 546,120"/>
-    <polyline points="477,146 536,192 582,192"/>
-    <polyline points="429,269 528,274 582,274"/>
-    <polyline points="483,274 540,342 582,342"/>
-    <polyline points="432,422 532,422 582,422"/>
-    <polyline points="365,430 486,498 582,498"/>
+    <polyline points="497,135 544,118 574,118"/>
+    <polyline points="464,130 494,108 544,118"/>
+    <polyline points="477,146 534,199 574,199"/>
+    <polyline points="429,269 472,252 536,252 574,274"/>
+    <polyline points="483,274 536,342 574,342"/>
+    <polyline points="432,422 530,422 574,422"/>
+    <polyline points="365,430 486,498 574,498"/>
   </g>
 
   <g class="leader">
@@ -131,13 +131,13 @@
     <polyline points="326,393 292,442 234,442"/>
     <polyline points="337,438 292,512 234,512"/>
     <!-- Right side -->
-    <polyline points="497,135 546,120 582,120"/>
-    <polyline points="464,130 520,114 546,120"/>
-    <polyline points="477,146 536,192 582,192"/>
-    <polyline points="429,269 528,274 582,274"/>
-    <polyline points="483,274 540,342 582,342"/>
-    <polyline points="432,422 532,422 582,422"/>
-    <polyline points="365,430 486,498 582,498"/>
+    <polyline points="497,135 544,118 574,118"/>
+    <polyline points="464,130 494,108 544,118"/>
+    <polyline points="477,146 534,199 574,199"/>
+    <polyline points="429,269 472,252 536,252 574,274"/>
+    <polyline points="483,274 536,342 574,342"/>
+    <polyline points="432,422 530,422 574,422"/>
+    <polyline points="365,430 486,498 574,498"/>
   </g>
 
   <!-- ================= CITY PINS ================= -->
@@ -217,50 +217,50 @@
 
   <!-- ================= RIGHT CALLOUT CARDS ================= -->
   <!-- Tamsui & Keelung -->
-  <g transform="translate(582, 92)">
-    <rect width="216" height="54" rx="8" class="box"/>
-    <rect width="4" height="54" rx="2" fill="#2563eb"/>
+  <g transform="translate(574, 92)">
+    <rect width="224" height="52" rx="8" class="box"/>
+    <rect width="4" height="52" rx="2" fill="#2563eb"/>
     <text x="14" y="20" class="city-title">淡水・基隆</text>
-    <text x="14" y="38" class="city-sub">紅毛城（西・蘭・清）・開港期の港町</text>
+    <text x="14" y="38" class="city-sub">紅毛城（西・蘭・清・英）・開港港町</text>
   </g>
 
   <!-- Taipei -->
-  <g transform="translate(582, 160)">
-    <rect width="216" height="74" rx="8" class="box"/>
-    <rect width="4" height="74" rx="2" fill="#dc2626"/>
-    <text x="14" y="20" class="city-title">台北（大稲埕・中心部）</text>
-    <text x="14" y="37" class="city-sub">迪化街・龍山寺（清朝の茶貿易・移民）</text>
-    <text x="14" y="52" class="city-sub">総統府・中正紀念堂・四四南村</text>
-    <text x="14" y="67" class="city-sub">二二八和平公園・国家人権博物館</text>
+  <g transform="translate(574, 160)">
+    <rect width="224" height="78" rx="8" class="box"/>
+    <rect width="4" height="78" rx="2" fill="#dc2626"/>
+    <text x="14" y="20" class="city-title">台北（大稲埕・中心部・近郊）</text>
+    <text x="14" y="37" class="city-sub">迪化街・龍山寺（茶貿易・移民街）</text>
+    <text x="14" y="53" class="city-sub">総統府・中正紀念堂・四四南村</text>
+    <text x="14" y="69" class="city-sub">二二八和平公園・国家人権博物館</text>
   </g>
 
   <!-- Nantou (Wushe) -->
-  <g transform="translate(582, 248)">
-    <rect width="216" height="52" rx="8" class="box"/>
+  <g transform="translate(574, 248)">
+    <rect width="224" height="52" rx="8" class="box"/>
     <rect width="4" height="52" rx="2" fill="#059669"/>
     <text x="14" y="20" class="city-title">南投（霧社）</text>
     <text x="14" y="38" class="city-sub">霧社事件の舞台・山間部原住民族</text>
   </g>
 
   <!-- Hualien -->
-  <g transform="translate(582, 316)">
-    <rect width="216" height="52" rx="8" class="box"/>
+  <g transform="translate(574, 316)">
+    <rect width="224" height="52" rx="8" class="box"/>
     <rect width="4" height="52" rx="2" fill="#059669"/>
     <text x="14" y="20" class="city-title">花蓮</text>
-    <text x="14" y="38" class="city-sub">アミ族など原住民族文化・東部開拓</text>
+    <text x="14" y="38" class="city-sub">アミ族など多様な原住民族文化</text>
   </g>
 
   <!-- Taitung -->
-  <g transform="translate(582, 396)">
-    <rect width="216" height="52" rx="8" class="box"/>
+  <g transform="translate(574, 396)">
+    <rect width="224" height="52" rx="8" class="box"/>
     <rect width="4" height="52" rx="2" fill="#059669"/>
     <text x="14" y="20" class="city-title">台東</text>
     <text x="14" y="38" class="city-sub">国立台湾史前文化博物館・東部文化</text>
   </g>
 
   <!-- Pingtung -->
-  <g transform="translate(582, 472)">
-    <rect width="216" height="52" rx="8" class="box"/>
+  <g transform="translate(574, 472)">
+    <rect width="224" height="52" rx="8" class="box"/>
     <rect width="4" height="52" rx="2" fill="#059669"/>
     <text x="14" y="20" class="city-title">屏東</text>
     <text x="14" y="38" class="city-sub">台湾原住民族文化園区・牡丹社事件</text>
@@ -269,13 +269,13 @@
   <!-- ================= LEGEND FOOTER ================= -->
   <g transform="translate(92, 576)">
     <rect x="0" y="0" width="636" height="28" rx="14" fill="#ffffff" fill-opacity="0.9" stroke="#cbd5e1" stroke-width="1"/>
-    <circle cx="24" cy="14" r="5" fill="#dc2626"/>
-    <text x="34" y="18" class="legend-text">政治・歴史の中心</text>
-    <circle cx="158" cy="14" r="5" fill="#2563eb"/>
-    <text x="168" y="18" class="legend-text">大航海・開港の港町</text>
-    <circle cx="308" cy="14" r="5" fill="#7c3aed"/>
-    <text x="318" y="18" class="legend-text">近代化・産業拠点</text>
-    <circle cx="446" cy="14" r="5" fill="#059669"/>
-    <text x="456" y="18" class="legend-text">原住民族文化・東部/山間</text>
+    <circle cx="42" cy="14" r="5" fill="#dc2626"/>
+    <text x="52" y="18" class="legend-text">政治・歴史の中心</text>
+    <circle cx="176" cy="14" r="5" fill="#2563eb"/>
+    <text x="186" y="18" class="legend-text">大航海・開港の港町</text>
+    <circle cx="326" cy="14" r="5" fill="#7c3aed"/>
+    <text x="336" y="18" class="legend-text">近代化・産業拠点</text>
+    <circle cx="464" cy="14" r="5" fill="#059669"/>
+    <text x="474" y="18" class="legend-text">原住民族文化・東部/山間</text>
   </g>
 </svg>
