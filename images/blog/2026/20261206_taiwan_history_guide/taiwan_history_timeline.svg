@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390" role="img" aria-label="台湾史の時代区分と期間の長さ（1624年〜現在）">
+  <defs>
+    <style>
+      .title { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 17px; font-weight: 700; fill: #1e293b; }
+      .subtitle { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 12px; fill: #64748b; }
+      .tick-label { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 11px; font-weight: 600; fill: #64748b; }
+      .bar-label { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 13.5px; font-weight: 700; fill: #ffffff; }
+      .bar-sub { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 11px; fill: #fefce8; }
+      .card-title { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+      .card-years { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 11px; font-weight: 700; fill: #334155; }
+      .card-sub { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 10.5px; fill: #475569; }
+      .note-text { font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 11px; fill: #475569; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+      .leader { stroke: #64748b; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="4" y="4" width="812" height="382" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="410" y="34" text-anchor="middle" class="title">台湾史の時代区分と期間の長さ（比例年表）</text>
+  <text x="410" y="54" text-anchor="middle" class="subtitle">1624年〜2026年（402年間）を等間隔スケールで表示 ※清朝時代が全体の半分以上を占める</text>
+
+  <!-- Subtle 50-year vertical grid lines (1624 = x:128, 2026 = x:788, 1yr = 1.6418px) -->
+  <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="171" y1="162" x2="171" y2="246"/>
+    <line x1="253" y1="162" x2="253" y2="246"/>
+    <line x1="335" y1="162" x2="335" y2="246"/>
+    <line x1="417" y1="162" x2="417" y2="246"/>
+    <line x1="499" y1="162" x2="499" y2="246"/>
+    <line x1="581" y1="162" x2="581" y2="246"/>
+    <line x1="663" y1="162" x2="663" y2="246"/>
+    <line x1="745" y1="162" x2="745" y2="246"/>
+  </g>
+
+  <!-- 50-year Tick Labels -->
+  <g text-anchor="middle" class="tick-label">
+    <text x="171" y="261">1650</text>
+    <text x="253" y="261">1700</text>
+    <text x="335" y="261">1750</text>
+    <text x="417" y="261">1800</text>
+    <text x="499" y="261">1850</text>
+    <text x="581" y="261">1900</text>
+    <text x="663" y="261">1950</text>
+    <text x="745" y="261">2000</text>
+  </g>
+
+  <!-- ================= MAIN TIMELINE BAR (y=180..228, height=48) ================= -->
+  <!-- 1. Indigenous Era (non-linear compressed left segment: x=26..114) -->
+  <rect x="26" y="180" width="88" height="48" rx="6" fill="#059669"/>
+  <text x="70" y="201" text-anchor="middle" class="bar-label" style="font-size:12px;">先住民族</text>
+  <text x="70" y="217" text-anchor="middle" class="bar-sub">〜1624年</text>
+
+  <!-- Scale Break Symbol between x=114 and x=128 -->
+  <g stroke="#64748b" stroke-width="1.8" fill="none" stroke-linecap="round">
+    <path d="M 118 176 L 122 204 L 118 232"/>
+    <path d="M 123 176 L 127 204 L 123 232"/>
+  </g>
+
+  <!-- 2. Dutch & Spanish Era (1624-1662, 38yr: x=128.0..190.4, w=62.4) -->
+  <rect x="128" y="180" width="62.4" height="48" fill="#2563eb"/>
+  <!-- Spanish North sub-bar (1626-1642, 16yr: x=131.3..157.6) -->
+  <rect x="131.3" y="216" width="26.3" height="10" rx="2" fill="#93c5fd" opacity="0.9"/>
+  <text x="159.2" y="203" text-anchor="middle" class="bar-label" style="font-size:11.5px;">38年</text>
+
+  <!-- 3. Zheng Era (1662-1683, 21yr: x=190.4..224.9, w=34.5) -->
+  <rect x="190.4" y="180" width="34.5" height="48" fill="#f97316"/>
+  <text x="207.6" y="203" text-anchor="middle" class="bar-label" style="font-size:11px;">21年</text>
+
+  <!-- 4. Qing Era (1683-1895, 212yr: x=224.9..572.9, w=348.0) -->
+  <rect x="224.9" y="180" width="348.0" height="48" fill="#ca8a04"/>
+  <text x="398.9" y="201" text-anchor="middle" class="bar-label">清朝統治時代（212年）</text>
+  <text x="398.9" y="218" text-anchor="middle" class="bar-sub">1683〜1895年・約53%</text>
+
+  <!-- 5. Japanese Era (1895-1945, 50yr: x=572.9..655.0, w=82.1) -->
+  <rect x="572.9" y="180" width="82.1" height="48" fill="#dc2626"/>
+  <text x="614.0" y="201" text-anchor="middle" class="bar-label" style="font-size:12px;">日本統治</text>
+  <text x="614.0" y="217" text-anchor="middle" class="bar-sub">50年</text>
+
+  <!-- 6. Postwar & Martial Law Era (1945-1987, 42yr: x=655.0..724.0, w=69.0) -->
+  <rect x="655.0" y="180" width="69.0" height="48" fill="#475569"/>
+  <!-- Martial Law sub-bar (1949-1987, 38yr: x=661.6..724.0) -->
+  <rect x="661.6" y="216" width="62.4" height="10" rx="2" fill="#94a3b8" opacity="0.85"/>
+  <text x="689.5" y="203" text-anchor="middle" class="bar-label" style="font-size:11.5px;">42年</text>
+
+  <!-- 7. Democratization & Modern Era (1987-2026, 39yr: x=724.0..788.0, w=64.0) -->
+  <rect x="724.0" y="180" width="64.0" height="48" rx="0" fill="#7c3aed"/>
+  <rect x="782.0" y="180" width="6.0" height="48" rx="3" fill="#7c3aed"/>
+  <text x="756.0" y="203" text-anchor="middle" class="bar-label" style="font-size:11.5px;">39年</text>
+
+  <!-- Vertical white dividers between contiguous eras -->
+  <g stroke="#ffffff" stroke-width="1.2">
+    <line x1="190.4" y1="180" x2="190.4" y2="228"/>
+    <line x1="224.9" y1="180" x2="224.9" y2="228"/>
+    <line x1="572.9" y1="180" x2="572.9" y2="228"/>
+    <line x1="655.0" y1="180" x2="655.0" y2="228"/>
+    <line x1="724.0" y1="180" x2="724.0" y2="228"/>
+  </g>
+
+  <!-- ================= LEADER LINES ================= -->
+  <g class="leader">
+    <!-- Top row -->
+    <polyline points="159.2,180 159.2,150"/>
+    <polyline points="515.5,180 515.5,164 432,164 432,150"/>
+    <polyline points="614.0,180 614.0,164 592,164 592,150"/>
+    <polyline points="756.0,180 756.0,164 734,164 734,150"/>
+    <!-- Bottom row -->
+    <polyline points="70,228 70,278"/>
+    <polyline points="207.6,228 207.6,266 250,266 250,278"/>
+    <polyline points="689.5,228 689.5,278"/>
+  </g>
+
+  <!-- Anchor dots on bar edges -->
+  <g stroke="#ffffff" stroke-width="1.5">
+    <circle cx="159.2" cy="180" r="3.5" fill="#2563eb"/>
+    <circle cx="515.5" cy="180" r="3.5" fill="#ca8a04"/>
+    <circle cx="614.0" cy="180" r="3.5" fill="#dc2626"/>
+    <circle cx="756.0" cy="180" r="3.5" fill="#7c3aed"/>
+    <circle cx="70" cy="228" r="3.5" fill="#059669"/>
+    <circle cx="207.6" cy="228" r="3.5" fill="#f97316"/>
+    <circle cx="689.5" cy="228" r="3.5" fill="#475569"/>
+  </g>
+
+  <!-- ================= TOP CALLOUT CARDS (y=78..150) ================= -->
+  <!-- Dutch & Spanish -->
+  <g transform="translate(48, 78)">
+    <rect width="222" height="72" rx="8" class="card"/>
+    <rect width="4" height="72" rx="2" fill="#2563eb"/>
+    <text x="12" y="19" class="card-title">オランダ・スペイン統治</text>
+    <text x="12" y="36" class="card-years">1624〜1662年（38年間）</text>
+    <text x="12" y="52" class="card-sub">南部オランダ／北部スペイン（〜1642）</text>
+    <text x="12" y="65" class="card-sub">※バー内の水色帯がスペイン統治16年</text>
+  </g>
+
+  <!-- Qing Late Milestones -->
+  <g transform="translate(332, 86)">
+    <rect width="174" height="64" rx="8" class="card"/>
+    <rect width="4" height="64" rx="2" fill="#ca8a04"/>
+    <text x="12" y="19" class="card-title">清朝後期の転換点</text>
+    <text x="12" y="37" class="card-sub">1858-60年：開港（台湾茶輸出）</text>
+    <text x="12" y="53" class="card-sub">1885年：台湾省の建省布告</text>
+  </g>
+
+  <!-- Japanese Era -->
+  <g transform="translate(518, 86)">
+    <rect width="144" height="64" rx="8" class="card"/>
+    <rect width="4" height="64" rx="2" fill="#dc2626"/>
+    <text x="12" y="19" class="card-title">日本統治時代</text>
+    <text x="12" y="36" class="card-years">1895〜1945年（50年）</text>
+    <text x="12" y="53" class="card-sub">近代インフラ・皇民化</text>
+  </g>
+
+  <!-- Democratization & Modern -->
+  <g transform="translate(672, 86)">
+    <rect width="132" height="64" rx="8" class="card"/>
+    <rect width="4" height="64" rx="2" fill="#7c3aed"/>
+    <text x="12" y="19" class="card-title">民主化〜現代</text>
+    <text x="12" y="36" class="card-years">1987年〜（39年）</text>
+    <text x="12" y="53" class="card-sub">1996年 総統直接選挙</text>
+  </g>
+
+  <!-- ================= BOTTOM CALLOUT CARDS (y=278..348) ================= -->
+  <!-- Indigenous Era -->
+  <g transform="translate(22, 278)">
+    <rect width="144" height="64" rx="8" class="card"/>
+    <rect width="4" height="64" rx="2" fill="#059669"/>
+    <text x="12" y="19" class="card-title">先住民族の時代</text>
+    <text x="12" y="36" class="card-years">〜1624年（数千年以上）</text>
+    <text x="12" y="53" class="card-sub">多様な原住民族の社会</text>
+  </g>
+
+  <!-- Zheng Era -->
+  <g transform="translate(178, 278)">
+    <rect width="156" height="64" rx="8" class="card"/>
+    <rect width="4" height="64" rx="2" fill="#f97316"/>
+    <text x="12" y="19" class="card-title">鄭氏政権時代</text>
+    <text x="12" y="36" class="card-years">1662〜1683年（21年）</text>
+    <text x="12" y="53" class="card-sub">鄭成功〜3代・初の漢人政権</text>
+  </g>
+
+  <!-- Insight Box (Center Bottom) -->
+  <g transform="translate(348, 282)">
+    <rect width="218" height="56" rx="8" fill="#fefce8" stroke="#fde047" stroke-width="1"/>
+    <text x="12" y="21" class="card-title" style="font-size:11.5px; fill:#854d0e;">長さの比較ポイント</text>
+    <text x="12" y="37" class="note-text" style="font-size:10.5px;">清朝（212年）が圧倒的に長く、</text>
+    <text x="12" y="50" class="note-text" style="font-size:10.5px;">蘭・日・戒厳令・民主化は各40〜50年規模</text>
+  </g>
+
+  <!-- Postwar & Martial Law -->
+  <g transform="translate(580, 278)">
+    <rect width="222" height="72" rx="8" class="card"/>
+    <rect width="4" height="72" rx="2" fill="#475569"/>
+    <text x="12" y="19" class="card-title">戦後〜戒厳令時代</text>
+    <text x="12" y="36" class="card-years">1945〜1987年（42年間）</text>
+    <text x="12" y="52" class="card-sub">二・二八事件／白色テロ・高度成長</text>
+    <text x="12" y="65" class="card-sub">※バー内の灰帯が戒厳令（1949〜87・38年）</text>
+  </g>
+</svg>
