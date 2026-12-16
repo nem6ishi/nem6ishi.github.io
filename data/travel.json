@@ -14,27 +14,32 @@
                         {
                             "name": "高雄",
                             "nameEn": "Kaohsiung",
-                            "dates": "12/25 - 12/29"
+                            "dates": "12/25 - 12/29",
+                            "guide": "/blog/article.html?id=2026/20261213_kaohsiung_travel_guide&from=travel"
                         },
                         {
                             "name": "台南",
                             "nameEn": "Tainan",
-                            "dates": "12/29 - 01/02"
+                            "dates": "12/29 - 01/02",
+                            "guide": "/blog/article.html?id=2026/20261214_tainan_travel_guide&from=travel"
                         },
                         {
                             "name": "嘉義",
                             "nameEn": "Chiayi",
-                            "dates": "01/02 - 01/05"
+                            "dates": "01/02 - 01/05",
+                            "guide": "/blog/article.html?id=2026/20261214_chiayi_travel_guide&from=travel"
                         },
                         {
                             "name": "台中",
                             "nameEn": "Taichung",
-                            "dates": "01/05 - 01/07"
+                            "dates": "01/05 - 01/07",
+                            "guide": "/blog/article.html?id=2026/20261214_taichung_travel_guide&from=travel"
                         },
                         {
                             "name": "台北",
                             "nameEn": "Taipei",
-                            "dates": "01/07 - 01/08"
+                            "dates": "01/07 - 01/08",
+                            "guide": "/blog/article.html?id=2026/20261214_taipei_travel_guide&from=travel"
                         }
                     ]
                 }

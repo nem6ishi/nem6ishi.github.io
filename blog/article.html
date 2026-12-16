@@ -38,7 +38,7 @@
     <div
         class="max-w-4xl w-11/12 md:w-full mx-auto mt-28 mb-12 bg-white p-6 sm:p-10 rounded-2xl shadow-xl ring-1 ring-gray-200/50 animate-fade-in">
         <!-- パンくずリスト -->
-        <nav class="text-sm mb-8 text-gray-500">
+        <nav id="article-breadcrumb" class="text-sm mb-8 text-gray-500">
             <a href="../index.html" class="hover:text-blue-600 transition-colors">トップ</a>
             <span class="mx-2 text-gray-300">/</span>
             <a href="../blog.html" class="hover:text-blue-600 transition-colors">ブログ</a>
@@ -84,13 +84,13 @@
         <!-- (任意) 記事フッター: タグ、カテゴリ、ソーシャルシェアボタンなど -->
         <footer class="mt-12 pt-6 border-t border-gray-200">
             <div class="flex justify-between items-center text-sm">
-                <a href="../blog.html"
+                <a id="article-back-link" href="../blog.html"
                     class="text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24"
                         stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
                     </svg>
-                    ブログ一覧に戻る
+                    <span id="article-back-label">ブログ一覧に戻る</span>
                 </a>
                 <a href="../index.html" class="text-gray-500 hover:text-blue-600 transition-colors">
                     トップページへ
@@ -114,6 +114,26 @@
             // URLから記事IDを取得
             const params = new URLSearchParams(window.location.search);
             const articleId = params.get('id');
+            const fromSection = params.get('from');
+
+            if (fromSection === 'travel') {
+                const breadcrumbNav = document.getElementById('article-breadcrumb');
+                if (breadcrumbNav) {
+                    breadcrumbNav.innerHTML = `
+                        <a href="../index.html" class="hover:text-blue-600 transition-colors">トップ</a>
+                        <span class="mx-2 text-gray-300">/</span>
+                        <a href="../hobbies.html" class="hover:text-blue-600 transition-colors">趣味</a>
+                        <span class="mx-2 text-gray-300">/</span>
+                        <a href="../hobbies/travel.html" class="hover:text-blue-600 transition-colors">海外旅行</a>
+                        <span class="mx-2 text-gray-300">/</span>
+                        <span id="breadcrumb-article-title" class="text-gray-400">記事タイトル</span>
+                    `;
+                }
+                const backLink = document.getElementById('article-back-link');
+                const backLabel = document.getElementById('article-back-label');
+                if (backLink) backLink.href = '../hobbies/travel.html';
+                if (backLabel) backLabel.textContent = '海外旅行に戻る';
+            }
 
             if (!articleId) {
                 displayError("記事IDが指定されていません。");
@@ -174,9 +194,12 @@
                 const article = articleMeta ? { ...articleMeta, ...mdData } : mdData;
 
                 if (article && article.title && article.date && article.content) {
-                    pageTitleElement.textContent = `${article.title} - ブログ / Blog - 根石 将人`;
+                    pageTitleElement.textContent = fromSection === 'travel'
+                        ? `${article.title} - 海外旅行 / Overseas Travel - 根石 将人`
+                        : `${article.title} - ブログ / Blog - 根石 将人`;
                     articleTitleElement.textContent = article.title;
-                    if (breadcrumbArticleTitleElement) breadcrumbArticleTitleElement.textContent = article.title;
+                    const currentBreadcrumbTitle = document.getElementById('breadcrumb-article-title');
+                    if (currentBreadcrumbTitle) currentBreadcrumbTitle.textContent = article.title;
 
                     const formatDateOnly = (dateStr) => {
                         const match = String(dateStr || '').match(/^(\d{4}-\d{2}-\d{2})/);

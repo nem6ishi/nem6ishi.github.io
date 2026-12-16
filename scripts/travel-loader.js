@@ -113,9 +113,13 @@ function formatCityName(city) {
     const baseName = city.nameEn
         ? `${escapeHtml(city.name)} / ${escapeHtml(city.nameEn)}`
         : escapeHtml(city.name);
-    return city.dates
-        ? `${baseName} <span class="text-xs text-gray-400 ml-1">(${escapeHtml(city.dates)})</span>`
-        : baseName;
+    const datesHtml = city.dates
+        ? ` <span class="text-xs text-gray-400 ml-1">(${escapeHtml(city.dates)})</span>`
+        : '';
+    const guideHtml = city.guide
+        ? ` <a href="${escapeHtml(city.guide)}" class="inline-flex items-center gap-0.5 ml-1.5 px-2 py-0.5 text-xs font-medium text-blue-600 bg-blue-50 hover:bg-blue-100 border border-blue-200/70 rounded-full transition-colors align-middle">${escapeHtml(city.guideLabel || '旅行ガイド')}<span aria-hidden="true">→</span></a>`
+        : '';
+    return `${baseName}${datesHtml}${guideHtml}`;
 }
 
 /**
