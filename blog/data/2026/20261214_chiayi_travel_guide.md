@@ -100,15 +100,20 @@ tags: 台湾, 嘉義, 旅行, グルメ, クラフトビール, 海外
 
 ## 3. クラフトビール・老屋バー・熱炒・老屋カフェ
 
+![嘉義クラフトビール＆老屋バー散策マップ](/images/blog/2026/20261214_chiayi_travel_guide/chiayi_craft_beer_map.png)
+
+*※下表の番号は上記「嘉義クラフトビール＆老屋バー散策マップ」の①〜⑤と連動している。*
+
 ### 嘉義クラフトビール ＆ 老屋バー
 
 | 地図 | 店名 | 住所・地図 | 定休日・時間目安 | 特徴 |
 | :---: | :--- | :--- | :--- | :--- |
-| ⑯ | **水母麥酒人** | 東區維新路9號 [Map](https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E6%AF%8D%E9%BA%A5%E9%85%92%E4%BA%BA%20%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E7%B6%AD%E6%96%B0%E8%B7%AF9%E8%99%9F) | **日・月曜休** / 19:00〜0:00 | 旧「院子里啤酒人」を引き継いだ中庭＆2Fテラス付き老屋クラフト専門店（タップ＋ボトル） |
-| ⑰ | **Hit Cat Café 打貓咖啡** | 東區共和路191巷3號（檜意森活村） [Map](https://www.google.com/maps/search/?api=1&query=Hit%20Cat%20Cafe%20%E6%89%93%E8%B2%93%E5%92%96%E5%95%A1%20%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%B1%E5%92%8C%E8%B7%AF191%E5%B7%B73%E8%99%9F) | 無休 / 10:00〜18:00 | 嘉義・民雄の地元ブルワリー「**打貓酒廠**」直営。昼から檜木老屋で自家製地ビールと珈琲 |
-| ⑱ | **斗酒 BAR DOUJIOU** | 東區成仁街82號 [Map](https://www.google.com/maps/search/?api=1&query=%E6%96%97%E9%85%92%20BAR%20DOUJIOU%20%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%88%90%E4%BB%81%E8%A1%9782%E8%99%9F) | **月・火曜休** / 19:30〜2:00 | 築70年の藤家具店リノベ。阿里山茶・麵茶など嘉義素材カクテル |
-| ⑱ | **Bar kilogram**（Bar KG） | 西區成功街20號 [Map](https://www.google.com/maps/search/?api=1&query=Bar%20kilogram%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%88%90%E5%8A%9F%E8%A1%9720%E8%99%9F) | **水曜休** / 19:00〜1:30 | 檜木造りの静かな日式老屋バー（オンライン予約対応） |
-| ⑱ | **秉森酒室**（Bar Bingsen） | 西區林森西路528號 [Map](https://www.google.com/maps/search/?api=1&query=%E7%A7%89%E6%A3%AE%E9%85%92%E5%AE%A4%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%9E%97%E6%A3%AE%E8%A5%BF%E8%B7%AF528%E8%99%9F) | 不定休（木休あり） / 19:30〜1:30 | 嘉義駅近くの重厚な日式老屋バー |
+| ① | **水母麥酒人** | 東區維新路9號 [Map](https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E6%AF%8D%E9%BA%A5%E9%85%92%E4%BA%BA%20%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E7%B6%AD%E6%96%B0%E8%B7%AF9%E8%99%9F) | **日・月曜休** / 19:00〜0:00 | 旧「院子里啤酒人」を引き継いだ中庭＆2Fテラス付き老屋クラフト専門店（タップ＋ボトル） |
+| ② | **Hit Cat Café 打貓咖啡** | 東區共和路191巷3號（檜意森活村） [Map](https://www.google.com/maps/search/?api=1&query=Hit%20Cat%20Cafe%20%E6%89%93%E8%B2%93%E5%92%96%E5%95%A1%20%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E5%85%B1%E5%92%8C%E8%B7%AF191%E5%B7%B73%E8%99%9F) | 無休 / 10:00〜18:00 | 嘉義・民雄の地元ブルワリー「**打貓酒廠**」直営。昼から檜木老屋で自家製地ビールと珈琲 |
+| — | **打貓廚房 Hit Cat Kitchen** | 嘉義縣民雄鄉建國路二段42號 [Map](https://www.google.com/maps/search/?api=1&query=%E6%89%93%E8%B2%93%E5%BB%9A%E6%88%BF%20%E5%98%89%E7%BE%A9%E7%B8%A3%E6%B0%91%E9%9B%84%E9%84%89%E5%BB%BA%E5%9C%8B%E8%B7%AF%E4%BA%8C%E6%AE%B542%E8%99%9F) | 無休 / 10:00〜21:00 | 民雄エリアの打貓酒廠系大型レストラン＆タップルーム。豪州系クラフト＆米式料理 |
+| ③ | **斗酒 BAR DOUJIOU** | 東區成仁街82號 [Map](https://www.google.com/maps/search/?api=1&query=%E6%96%97%E9%85%92%20BAR%20DOUJIOU%20%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%8D%80%E6%88%90%E4%BB%81%E8%A1%9782%E8%99%9F) | **月・火曜休** / 19:30〜2:00 | 築70年の藤家具店リノベ。阿里山茶・麵茶など嘉義素材カクテル |
+| ④ | **Bar kilogram**（Bar KG） | 西區成功街20號 [Map](https://www.google.com/maps/search/?api=1&query=Bar%20kilogram%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%88%90%E5%8A%9F%E8%A1%9720%E8%99%9F) | **水曜休** / 19:00〜1:30 | 檜木造りの静かな日式老屋バー（オンライン予約対応） |
+| ⑤ | **秉森酒室**（Bar Bingsen） | 西區林森西路528號 [Map](https://www.google.com/maps/search/?api=1&query=%E7%A7%89%E6%A3%AE%E9%85%92%E5%AE%A4%20%E5%98%89%E7%BE%A9%E5%B8%82%E8%A5%BF%E5%8D%80%E6%9E%97%E6%A3%AE%E8%A5%BF%E8%B7%AF528%E8%99%9F) | 不定休（木休あり） / 19:30〜1:30 | 嘉義駅近くの重厚な日式老屋バー |
 
 *※旧「院子里啤酒人」「J-BIIRU 嘉啤酒餐酒館」「Charcoal Old Soul」「Come home 咖啡漫步」は閉店済み。*
 
