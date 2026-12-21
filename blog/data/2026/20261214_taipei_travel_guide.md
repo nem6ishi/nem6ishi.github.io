@@ -1,7 +1,7 @@
 ---
 title: 台北旅行ガイド：旧市街散策・グルメ・クラフトビール・お土産まとめ
 date: 2026-12-14
-updatedAt: 2026-12-14
+updatedAt: 2026-12-21
 tags: 台湾, 台北, 旅行, グルメ, クラフトビール, 海外
 ---
 
@@ -92,20 +92,20 @@ tags: 台湾, 台北, 旅行, グルメ, クラフトビール, 海外
 
 | 地図 | 店名 | 住所・地図 | 定休日・時間目安 | 特徴 |
 | :---: | :--- | :--- | :--- | :--- |
-| ⑯ | **Mikkeller Taipei 米凱樂啤酒吧** | 大同區南京西路241號 [Map](https://www.google.com/maps/search/?api=1&query=Mikkeller%20Taipei%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF241%E8%99%9F) | **月曜休** / 16:00〜0:00（金土〜1:00） | 大稻埕のバロック老洋館、24タップ常備。予約不可 |
-| ⑯ | **Floating Taipei 漂浮台北** | 大同區南京西路340號1F [Map](https://www.google.com/maps/search/?api=1&query=Floating%20Taipei%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF340%E8%99%9F) | 無休 / 18:00〜翌1:30（金土〜2:30） | Mikkellerから徒歩圏、台湾＆輸入18タップ＋台湾茶カクテル |
-| ⑰ | **臺虎精釀 Driftwood 西門町** | 萬華區昆明街46號1F [Map](https://www.google.com/maps/search/?api=1&query=Driftwood%20%E8%A5%BF%E9%96%80%E7%94%BA%20%E8%87%BA%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%98%86%E6%98%8E%E8%A1%9746%E8%99%9F) | 無休 / 17:00〜23:30（金土〜1:30） | 西門町の流木ビーチハウス風タップルーム。台北駅から至近 |
+| ⑯ | **Mikkeller Taipei 米凱樂啤酒吧** | 大同區南京西路241號 [Map](https://www.google.com/maps/search/?api=1&query=Mikkeller%20Taipei%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF241%E8%99%9F) | **月曜休** / 16:00〜0:00（金土〜1:00、日14:00〜22:00） | 大稻埕のバロック老洋館、24タップ常備。予約不可 |
+| ⑯ | **Floating Taipei 漂浮台北** | 大同區南京西路340號1F [Map](https://www.google.com/maps/search/?api=1&query=Floating%20Taipei%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF340%E8%99%9F) | 無休 / 18:00〜翌1:30（金土〜2:30、日〜0:00） | Mikkellerから徒歩圏、台湾＆輸入18タップ＋台湾茶カクテル |
+| ⑰ | **臺虎精釀 Driftwood 西門町** | 萬華區昆明街46號1F [Map](https://www.google.com/maps/search/?api=1&query=Driftwood%20%E8%A5%BF%E9%96%80%E7%94%BA%20%E8%87%BA%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E6%98%86%E6%98%8E%E8%A1%9746%E8%99%9F) | 無休 / 17:00〜23:30（金土15:00〜1:30、日15:00〜23:30） | 西門町の流木ビーチハウス風タップルーム。台北駅から至近 |
 | ⑱ | **掌門精釀啤酒 台北永康店** | 大安區永康街4巷10號 [Map](https://www.google.com/maps/search/?api=1&query=%E6%8E%8C%E9%96%80%E7%B2%BE%E9%87%80%E5%95%A4%E9%85%92%20%E5%8F%B0%E5%8C%97%E6%B0%B8%E5%BA%B7%E5%BA%97%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%B0%B8%E5%BA%B7%E8%A1%974%E5%B7%B710%E8%99%9F) | 無休 / 14:00〜0:00（金土〜1:00） | 掌門の創始1号店（※華山店は永久閉店済み） |
-| ⑱ | **臺虎居餃屋** | 大安區金華街155號（榕錦時光） [Map](https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E8%99%8E%E5%B1%85%E9%A4%83%E5%B1%8B%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%87%91%E8%8F%AF%E8%A1%97155%E8%99%9F) | 無休 | 日式古民家×餃子×臺虎生ビール |
-| ⑲ | **臺虎精釀 啜飲室大安** | 大安區仁愛路四段27巷34號1F [Map](https://www.google.com/maps/search/?api=1&query=%E5%95%9C%E9%A3%B2%E5%AE%A4%E5%A4%A7%E5%AE%89%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B527%E5%B7%B734%E8%99%9F) | 無休 / 16:00〜23:00（金土12:00〜） | 移転2.0旗艦店。1Fタップ＆バーガー、地下にバー併設 |
+| ⑱ | **臺虎居餃屋** | 大安區金華街155號（榕錦時光） [Map](https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E8%99%8E%E5%B1%85%E9%A4%83%E5%B1%8B%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E9%87%91%E8%8F%AF%E8%A1%97155%E8%99%9F) | 無休 / 16:00〜23:30（金土11:00〜0:30、日11:00〜23:30） | 日式古民家×餃子×臺虎生ビール |
+| ⑲ | **臺虎精釀 啜飲室大安** | 大安區仁愛路四段27巷34號1F [Map](https://www.google.com/maps/search/?api=1&query=%E5%95%9C%E9%A3%B2%E5%AE%A4%E5%A4%A7%E5%AE%89%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BB%81%E6%84%9B%E8%B7%AF%E5%9B%9B%E6%AE%B527%E5%B7%B734%E8%99%9F) | 無休 / 16:00〜23:00（金土12:00〜0:30、日12:00〜23:00） | 移転2.0旗艦店。1Fタップ＆バーガー、地下にバー併設 |
 | ⑲ | **Draft Land 忠孝本店** | 大安區忠孝東路四段248巷2號1F [Map](https://www.google.com/maps/search/?api=1&query=Draft%20Land%20%E5%BF%A0%E5%AD%9D%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%9B%9B%E6%AE%B5248%E5%B7%B72%E8%99%9F) | 無休 / 18:00〜1:00 | アジア初の汲飲式カクテル（Cocktails on Tap）元祖 |
 | ⑲ | **ABV 地中海餐酒館 台北光復店** | 大安區光復南路260巷39號 [Map](https://www.google.com/maps/search/?api=1&query=ABV%20%E5%9C%B0%E4%B8%AD%E6%B5%B7%E9%A4%90%E9%85%92%E9%A4%A8%20%E5%85%89%E5%BE%A9%E5%BA%97%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF260%E5%B7%B739%E8%99%9F) | 無休 / 12:00〜翌1:30 | 常時**300種超**の世界＆台湾瓶装クラフト。昼飲み可 |
-| ⑳ | **臺虎精釀 啜飲室 Landmark** | 信義區忠孝東路五段68號 [Map](https://www.google.com/maps/search/?api=1&query=%E5%95%9C%E9%A3%B2%E5%AE%A4%20Landmark%20%E8%87%BA%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B568%E8%99%9F) | 無休 / 17:00〜23:30（金土15:00〜） | 信義エリアの半露天立飲タップルーム |
-| ㉑ | **23 Public**（23號啤酒直営） | 大安區復興南路二段332號 [Map](https://www.google.com/maps/search/?api=1&query=23%20Public%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5332%E8%99%9F) | 無休 / 12:30〜0:00（月火16:30〜） | 旧辛亥路から移転継続。23 Brewing直営タップルーム |
-| ㉑ | **Crafted Beer & Co.** | 中山區玉門街1號（圓山MAJI S11） [Map](https://www.google.com/maps/search/?api=1&query=Crafted%20Beer%20%E5%9C%93%E5%B1%B1%20%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E7%8E%89%E9%96%80%E8%A1%971%E8%99%9F) | **月曜休** / 17:00〜23:30（週末昼〜） | 老舗ボトルショップ兼バー。6本/12本持ち帰り割引あり |
-| ㉑ | **啤酒土狗 Beer to Go** | 中正區新生南路一段6-9號1F [Map](https://www.google.com/maps/search/?api=1&query=%E5%95%A4%E9%85%92%E5%9C%9F%E7%8B%97%20Beer%20to%20Go%20%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E6%96%B0%E7%94%9F%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B56-9%E8%99%9F) | 不定休 / 19:00〜翌2:00頃 | 忠孝新生そば、国内外クラフトの深夜ボトルショップ＆バー |
+| ⑳ | **臺虎精釀 啜飲室 Landmark** | 信義區忠孝東路五段68號 [Map](https://www.google.com/maps/search/?api=1&query=%E5%95%9C%E9%A3%B2%E5%AE%A4%20Landmark%20%E8%87%BA%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%BA%94%E6%AE%B568%E8%99%9F) | 無休 / 17:00〜23:30（金土15:00〜1:30、日15:00〜23:30） | 信義エリアの半露天立飲タップルーム |
+| ㉑ | **Crafted Beer & Co.** | 中山區玉門街1號（圓山MAJI S11） [Map](https://www.google.com/maps/search/?api=1&query=Crafted%20Beer%20%E5%9C%93%E5%B1%B1%20%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E7%8E%89%E9%96%80%E8%A1%971%E8%99%9F) | **月曜休** / 17:00〜23:30（土日14:00〜、日〜22:30） | 老舗ボトルショップ兼バー。6本/12本持ち帰り割引あり |
+| — | **23 Public**（23號啤酒直営） | 大安區復興南路二段332號 [Map](https://www.google.com/maps/search/?api=1&query=23%20Public%20%E8%87%BA%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5332%E8%99%9F) | 無休 / 12:30〜0:00（月火16:30〜、金土〜1:00） | 旧辛亥路から移転継続（科技大樓駅付近）。23 Brewing直営タップルーム |
+| — | **啤酒土狗 Beer to Go** | 中正區新生南路一段6-9號1F [Map](https://www.google.com/maps/search/?api=1&query=%E5%95%A4%E9%85%92%E5%9C%9F%E7%8B%97%20Beer%20to%20Go%20%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E6%96%B0%E7%94%9F%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B56-9%E8%99%9F) | 不定休 / 17:00〜翌2:00頃（金土〜3:00） | 忠孝新生・華山1914（地図⑤）そば、国内外クラフトの深夜ボトルショップ＆バー |
 
-*※郊外ブルワリーとして、三重区の**啤酒頭釀造 觀光酒廠**（新北市三重區中興北街50號 / 直営バー平日17:00〜20:30 / [Map](https://www.google.com/maps/search/?api=1&query=%E5%95%A4%E9%85%92%E9%A0%AD%E9%87%80%E9%80%A0%20%E8%A7%80%E5%85%89%E9%85%92%E5%BB%A0%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E4%B8%AD%E8%88%88%E5%8C%97%E8%A1%9750%E8%99%9F)）がある。なお**吉姆老爹 台北大稻埕店・掌門 華山店・碧耳貓 BeerCat・啤調客 bEEru・蔡氏釀酒 西門店**はいずれも閉店済み。*
+*※このほか、2026年12月19日には松山區敦化北路218號B1に Mikkeller 2号店「**Mikkeller TSA**（米凱樂敦北店）」がオープン。郊外ブルワリーとして三重区の**啤酒頭釀造 觀光酒廠**（新北市三重區中興北街50號 / 直営バー平日17:00〜20:30・土日予約制 / [Map](https://www.google.com/maps/search/?api=1&query=%E5%95%A4%E9%85%92%E9%A0%AD%E9%87%80%E9%80%A0%20%E8%A7%80%E5%85%89%E9%85%92%E5%BB%A0%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E4%B8%AD%E8%88%88%E5%8C%97%E8%A1%9750%E8%99%9F)）がある。なお**吉姆老爹 台北大稻埕店・掌門 華山店・碧耳貓 BeerCat・啤調客 bEEru・蔡氏釀酒 西門店**はいずれも閉店済み。*
 
 ### 「18天台灣生啤酒」と長安東路・中山ローカル熱炒
 
