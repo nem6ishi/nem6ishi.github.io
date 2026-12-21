@@ -258,6 +258,12 @@
                     const protectedContent = protectMath(article.content);
                     articleContentElement.innerHTML = restoreMath(marked.parse(protectedContent));
 
+                    // Google Mapsリンクは常に別タブで開く
+                    articleContentElement.querySelectorAll('a[href*="google.com/maps"]').forEach((a) => {
+                        a.target = '_blank';
+                        a.rel = 'noopener noreferrer';
+                    });
+
                     // コードハイライトの適用（手動実行が必要な場合用）
                     document.querySelectorAll('pre code').forEach((el) => {
                         hljs.highlightElement(el);
