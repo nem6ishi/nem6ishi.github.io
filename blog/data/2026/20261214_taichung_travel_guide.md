@@ -47,7 +47,7 @@ tags: 台湾, 台中, 旅行, グルメ, クラフトビール, 海外
 
 ## 2. 台中グルメガイド
 
-![台中中心部 グルメ＆お土産散策マップ](/images/blog/2026/20261214_taichung_travel_guide/taichung_center_food_beer_map.png)
+![台中中心部 グルメ＆お土産散策マップ](/images/blog/2026/20261214_taichung_travel_guide/taichung_center_food_map.png)
 
 *※中心部マップは中區・西區・西屯區の主要スポットと連動。クラフトビール店は第3章の専用マップに掲載している。*
 
@@ -120,7 +120,7 @@ tags: 台湾, 台中, 旅行, グルメ, クラフトビール, 海外
 
 | 中心部地図 | 店名 | エリア | 定休日・時間目安 | 特徴 |
 | :---: | :--- | :--- | :--- | :--- |
-| ㉒ | **醉鴛鴦花園廣場** | [南屯](https://www.google.com/maps/search/?api=1&query=%E9%86%89%E9%B4%9B%E9%B4%A6%E8%8A%B1%E5%9C%92%E5%BB%A3%E5%A0%B4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%85%AC%E7%9B%8A%E8%B7%AF%E4%BA%8C%E6%AE%B5266%E8%99%9F) | 無休 / 17:00〜翌2:00 | 台中の老舗大型ガーデン熱炒＆ビアホール |
+| ⑯ | **醉鴛鴦花園廣場** | [南屯](https://www.google.com/maps/search/?api=1&query=%E9%86%89%E9%B4%9B%E9%B4%A6%E8%8A%B1%E5%9C%92%E5%BB%A3%E5%A0%B4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8D%97%E5%B1%AF%E5%8D%80%E5%85%AC%E7%9B%8A%E8%B7%AF%E4%BA%8C%E6%AE%B5266%E8%99%9F) | 無休 / 17:00〜翌2:00 | 台中の老舗大型ガーデン熱炒＆ビアホール |
 | — | **阿秋大肥鵝海鮮樓** | [西屯](https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E7%A7%8B%E5%A4%A7%E8%82%A5%E9%B5%9D%E6%B5%B7%E9%AE%AE%E6%A8%93%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%B8%82%E6%94%BF%E5%8D%97%E4%B8%80%E8%B7%AF128%E8%99%9F) | 無休 / 11:00〜14:00・17:00〜翌1:00 | 名物の焼鵝（ローストグース）と海鮮中華（※旧黎明店は閉店） |
 | — | **港町十三番地 太原店** | [北屯](https://www.google.com/maps/search/?api=1&query=%E6%B8%AF%E7%94%BA%E5%8D%81%E4%B8%89%E7%95%AA%E5%9C%B0%20%E5%A4%AA%E5%8E%9F%E5%BA%97%20%E8%87%BA%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E5%A4%AA%E5%8E%9F%E8%B7%AF%E4%B8%89%E6%AE%B51136-5%E8%99%9F) | 無休 / 11:30〜翌1:30 | 台式熱炒×日式居酒屋 |
 

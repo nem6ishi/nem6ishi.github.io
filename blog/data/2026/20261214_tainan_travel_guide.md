@@ -58,7 +58,7 @@ tags: 台湾, 台南, 旅行, グルメ, クラフトビール, 海外
 
 ## 3. 台南グルメガイド
 
-![台南中心部 グルメ＆老宅バー散策マップ](/images/blog/2026/20261214_tainan_travel_guide/tainan_center_food_beer_map.png)
+![台南中心部 グルメ＆老宅バー散策マップ](/images/blog/2026/20261214_tainan_travel_guide/tainan_center_food_map.png)
 
 *※中心部マップは中西區・北區の主要スポットと連動。クラフトビール店は第4章の専用マップに掲載している。*
 
@@ -157,12 +157,12 @@ tags: 台湾, 台南, 旅行, グルメ, クラフトビール, 海外
 
 | 中心部地図 | 店名 | エリア | 定休日・時間目安 | 特徴 |
 | :---: | :--- | :--- | :--- | :--- |
-| ㉑ | **Bar T.C.R.C.** | [新美街](https://www.google.com/maps/search/?api=1&query=Bar%20TCRC%20%E8%87%BA%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97117%E8%99%9F) | **日曜休** / 20:00〜2:00 | 台南老宅バー文化の始祖。inline完全予約制 |
-| ㉑ | **Bar Home** | [中西區](https://www.google.com/maps/search/?api=1&query=Bar%20Home%20%E8%87%BA%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF23%E5%B7%B71%E8%99%9F) | 不定休 / 19:00〜1:00 | T.C.R.C.姉妹店、洋館風老宅。inline完全予約制 |
-| ㉒ | **Moonrock** | [北區](https://www.google.com/maps/search/?api=1&query=Moonrock%20%E5%8F%B0%E5%8D%97%20%E8%87%BA%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF22%E5%B7%B742%E5%BC%8413%E8%99%9F) | 不定休 / 20:00〜2:00 | Asia's 50 Best Bars常連の路地奥老宅バー。事前予約推奨 |
-| ㉓ | **梅鑫海產店** | [海安路](https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E9%91%AB%E6%B5%B7%E7%94%A2%E5%BA%97%20%E8%87%BA%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5330%E5%B7%B71%E8%99%9F) | **火曜休** / 17:30〜23:30 | 海安路の創業約40年・無菜單（メニューなし）海鮮熱炒 |
-| ㉓ | **舞鶴燒烤舖 海安店** | [海安路](https://www.google.com/maps/search/?api=1&query=%E8%88%9E%E9%B6%B4%E7%87%92%E7%83%A4%E8%88%96%20%E6%B5%B7%E5%AE%89%E5%BA%97%20%E8%87%BA%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%B0%8A%E7%8E%8B%E8%B7%AF92%E8%99%9F) | 基本無休 / 18:00〜1:00 | 海安路名物の露天ローテーブルで串焼き・熱炒とビール |
-| ㉔ | **夏林海鮮炭燒** | [南區](https://www.google.com/maps/search/?api=1&query=%E5%A4%8F%E6%9E%97%E6%B5%B7%E9%AE%AE%E7%82%AD%E7%87%92%20%E8%87%BA%E5%8D%97%E5%B8%82%E5%8D%97%E5%8D%80%E5%A4%8F%E6%9E%97%E8%B7%AF1%E4%B9%8B22%E8%99%9F) | 基本無休 / 16:30〜翌1:00 | **台湾ビール公式「18鮮」選出**の台南代表。炭火海鮮と18天生ビール |
+| ⑯ | **Bar T.C.R.C.** | [新美街](https://www.google.com/maps/search/?api=1&query=Bar%20TCRC%20%E8%87%BA%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%96%B0%E7%BE%8E%E8%A1%97117%E8%99%9F) | **日曜休** / 20:00〜2:00 | 台南老宅バー文化の始祖。inline完全予約制 |
+| ⑯ | **Bar Home** | [中西區](https://www.google.com/maps/search/?api=1&query=Bar%20Home%20%E8%87%BA%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF23%E5%B7%B71%E8%99%9F) | 不定休 / 19:00〜1:00 | T.C.R.C.姉妹店、洋館風老宅。inline完全予約制 |
+| ⑰ | **Moonrock** | [北區](https://www.google.com/maps/search/?api=1&query=Moonrock%20%E5%8F%B0%E5%8D%97%20%E8%87%BA%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF22%E5%B7%B742%E5%BC%8413%E8%99%9F) | 不定休 / 20:00〜2:00 | Asia's 50 Best Bars常連の路地奥老宅バー。事前予約推奨 |
+| ⑱ | **梅鑫海產店** | [海安路](https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E9%91%AB%E6%B5%B7%E7%94%A2%E5%BA%97%20%E8%87%BA%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E6%B5%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5330%E5%B7%B71%E8%99%9F) | **火曜休** / 17:30〜23:30 | 海安路の創業約40年・無菜單（メニューなし）海鮮熱炒 |
+| ⑱ | **舞鶴燒烤舖 海安店** | [海安路](https://www.google.com/maps/search/?api=1&query=%E8%88%9E%E9%B6%B4%E7%87%92%E7%83%A4%E8%88%96%20%E6%B5%B7%E5%AE%89%E5%BA%97%20%E8%87%BA%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E5%B0%8A%E7%8E%8B%E8%B7%AF92%E8%99%9F) | 基本無休 / 18:00〜1:00 | 海安路名物の露天ローテーブルで串焼き・熱炒とビール |
+| ⑲ | **夏林海鮮炭燒** | [南區](https://www.google.com/maps/search/?api=1&query=%E5%A4%8F%E6%9E%97%E6%B5%B7%E9%AE%AE%E7%82%AD%E7%87%92%20%E8%87%BA%E5%8D%97%E5%B8%82%E5%8D%97%E5%8D%80%E5%A4%8F%E6%9E%97%E8%B7%AF1%E4%B9%8B22%E8%99%9F) | 基本無休 / 16:30〜翌1:00 | **台湾ビール公式「18鮮」選出**の台南代表。炭火海鮮と18天生ビール |
 
 ---
 
