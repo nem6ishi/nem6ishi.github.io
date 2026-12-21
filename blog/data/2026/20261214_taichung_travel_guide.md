@@ -15,6 +15,10 @@ tags: 台湾, 台中, 旅行, グルメ, クラフトビール, 海外
 
 ---
 
+![台中 対象地区・主要スポット概要マップ](/images/blog/2026/20261214_taichung_travel_guide/taichung_highlights_map.png)
+
+---
+
 ## 1. 市内観光 ＆ 郊外日帰り
 
 ![台中広域＆日帰り遠足マップ](/images/blog/2026/20261214_taichung_travel_guide/taichung_wide_area_map.png)
@@ -45,7 +49,7 @@ tags: 台湾, 台中, 旅行, グルメ, クラフトビール, 海外
 
 ## 2. 台中グルメ（料理ジャンル別）
 
-![台中中心部 グルメ・クラフトビール＆お土産散策マップ](/images/blog/2026/20261214_taichung_travel_guide/taichung_center_food_beer_map.png)
+![台中中心部 グルメ＆お土産散策マップ](/images/blog/2026/20261214_taichung_travel_guide/taichung_center_food_beer_map.png)
 
 *※中心部マップは中區・西區・西屯區の主要22スポットを厳選掲載。本文中の「地図①〜㉒」と連動している。*
 

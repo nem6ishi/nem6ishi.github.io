@@ -15,6 +15,10 @@ tags: 台湾, 嘉義, 旅行, グルメ, クラフトビール, 海外
 
 ---
 
+![嘉義 対象地区・主要スポット概要マップ](/images/blog/2026/20261214_chiayi_travel_guide/chiayi_highlights_map.png)
+
+---
+
 ## 1. 市内観光 ＆ 日帰り遠足
 
 ![嘉義広域＆日帰り遠足マップ](/images/blog/2026/20261214_chiayi_travel_guide/chiayi_wide_area_map.png)
@@ -46,7 +50,7 @@ tags: 台湾, 嘉義, 旅行, グルメ, クラフトビール, 海外
 
 ## 2. 嘉義グルメ（料理ジャンル別）
 
-![嘉義中心部 グルメ・クラフトビール＆老屋カフェ散策マップ](/images/blog/2026/20261214_chiayi_travel_guide/chiayi_center_food_beer_map.png)
+![嘉義中心部 グルメ＆老屋カフェ散策マップ](/images/blog/2026/20261214_chiayi_travel_guide/chiayi_center_food_beer_map.png)
 
 *※中心部マップは嘉義市中心部の主要22スポットを厳選掲載。本文中の「地図①〜㉒」と連動している。*
 

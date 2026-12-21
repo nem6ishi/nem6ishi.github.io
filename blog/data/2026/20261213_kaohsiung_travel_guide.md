@@ -15,6 +15,10 @@ tags: 台湾, 高雄, 旅行, グルメ, クラフトビール, 海外
 
 ---
 
+![高雄 対象地区・主要スポット概要マップ](/images/blog/2026/20261213_kaohsiung_travel_guide/kaohsiung_highlights_map.png)
+
+---
+
 ## 1. 2026年12月の年末イベント
 
 12月下旬の高雄は温暖な気候のなか、市内中心部から港湾エリアにかけて大規模なクリスマスイベントが展開される。
@@ -73,7 +77,7 @@ tags: 台湾, 高雄, 旅行, グルメ, クラフトビール, 海外
 
 ## 3. 高雄グルメ（料理ジャンル別）
 
-![高雄中心部 グルメ・クラフトビール＆イベント散策マップ](/images/blog/2026/20261213_kaohsiung_travel_guide/kaohsiung_center_food_beer_map.png)
+![高雄中心部 グルメ＆イベント散策マップ](/images/blog/2026/20261213_kaohsiung_travel_guide/kaohsiung_center_food_beer_map.png)
 
 *※中心部マップは美麗島・前金・塩埕・駁二エリアの主要23スポットを厳選掲載。本文中の「地図①〜㉓」と連動している。*
 
