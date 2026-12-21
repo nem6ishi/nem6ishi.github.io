@@ -53,7 +53,7 @@ tags: 台湾, 高雄, 旅行, グルメ, クラフトビール, 海外
 
 ## 3. 高雄グルメガイド
 
-![高雄中心部 グルメ＆イベント散策マップ](/images/blog/2026/20261213_kaohsiung_travel_guide/kaohsiung_center_food_beer_map.png)
+![高雄中心部 観光・グルメ＆熱炒散策マップ](/images/blog/2026/20261213_kaohsiung_travel_guide/kaohsiung_center_food_map.png)
 
 *※中心部マップは美麗島・前金・塩埕・駁二エリアの主要17スポット（①〜⑰）と連動。一部番号（④・⑨・⑫・⑬・⑭）はエリア代表ピンである。クラフトビール店は第4章の専用マップに掲載している。*
 
