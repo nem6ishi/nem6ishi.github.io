@@ -25,6 +25,11 @@ document.addEventListener('DOMContentLoaded', async () => {
             renderTrips(upcomingTrips, upcomingContainer, { isUpcoming: true });
         }
 
+        // 持ち物リストをレンダリング
+        if (travelData.packingList && Array.isArray(travelData.packingList.categories) && travelData.packingList.categories.length > 0) {
+            renderPackingList(travelData.packingList);
+        }
+
         // 過去の旅行リストをレンダリング
         renderTrips(trips, container, { isUpcoming: false });
     } catch (error) {
@@ -155,3 +160,114 @@ function renderMultipleCountries(countries) {
 }
 
 
+
+const PACKING_STORAGE_KEY = 'travel-packing-checked';
+
+/**
+ * 持ち物リストをレンダリング
+ */
+function renderPackingList(packingList) {
+    const section = document.getElementById('packing-section');
+    const container = document.getElementById('packing-list-container');
+    const updatedEl = document.getElementById('packing-updated');
+    const progressEl = document.getElementById('packing-progress');
+    const resetBtn = document.getElementById('packing-reset-btn');
+    if (!section || !container) return;
+
+    section.classList.remove('hidden');
+
+    if (updatedEl && packingList.updatedAt) {
+        updatedEl.textContent = `Updated: ${formatDate(packingList.updatedAt)}`;
+    }
+
+    const loadChecked = () => {
+        try {
+            const raw = localStorage.getItem(PACKING_STORAGE_KEY);
+            return new Set(raw ? JSON.parse(raw) : []);
+        } catch {
+            return new Set();
+        }
+    };
+
+    const saveChecked = (checkedSet) => {
+        try {
+            localStorage.setItem(PACKING_STORAGE_KEY, JSON.stringify([...checkedSet]));
+        } catch {
+            // localStorage が使えない環境では無視
+        }
+    };
+
+    let checkedSet = loadChecked();
+    const allItems = packingList.categories.flatMap(cat => cat.items);
+
+    const updateProgress = () => {
+        if (!progressEl) return;
+        const checkedCount = allItems.filter(item => checkedSet.has(item)).length;
+        const totalCount = allItems.length;
+        progressEl.textContent = `${checkedCount} / ${totalCount}`;
+        if (checkedCount === totalCount && totalCount > 0) {
+            progressEl.className = 'text-xs font-medium px-2 py-0.5 rounded-full bg-green-100 text-green-700';
+        } else {
+            progressEl.className = 'text-xs font-medium px-2 py-0.5 rounded-full bg-gray-100 text-gray-600';
+        }
+    };
+
+    const render = () => {
+        container.innerHTML = packingList.categories.map(category => {
+            const title = category.nameEn
+                ? `${escapeHtml(category.name)} / ${escapeHtml(category.nameEn)}`
+                : escapeHtml(category.name);
+            const itemsHtml = category.items.map(item => {
+                const isChecked = checkedSet.has(item);
+                const textClass = isChecked ? 'line-through text-gray-400' : 'text-gray-700';
+                return `
+                    <li>
+                        <label class="flex items-start gap-2 cursor-pointer py-0.5 hover:text-gray-900">
+                            <input type="checkbox" data-packing-item="${escapeHtml(item)}" ${isChecked ? 'checked' : ''} class="mt-1 h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500 shrink-0">
+                            <span class="text-sm leading-relaxed ${textClass}">${escapeHtml(item)}</span>
+                        </label>
+                    </li>
+                `;
+            }).join('');
+
+            return `
+                <div class="border border-gray-100 rounded-md p-3 bg-gray-50/70">
+                    <h3 class="text-sm font-semibold text-gray-700 mb-2 pb-1 border-b border-gray-200/70">${title}</h3>
+                    <ul class="space-y-1">
+                        ${itemsHtml}
+                    </ul>
+                </div>
+            `;
+        }).join('');
+        updateProgress();
+    };
+
+    container.addEventListener('change', (event) => {
+        const checkbox = event.target.closest('input[type="checkbox"][data-packing-item]');
+        if (!checkbox) return;
+        const item = checkbox.getAttribute('data-packing-item');
+        if (checkbox.checked) {
+            checkedSet.add(item);
+        } else {
+            checkedSet.delete(item);
+        }
+        saveChecked(checkedSet);
+        const labelText = checkbox.nextElementSibling;
+        if (labelText) {
+            labelText.classList.toggle('line-through', checkbox.checked);
+            labelText.classList.toggle('text-gray-400', checkbox.checked);
+            labelText.classList.toggle('text-gray-700', !checkbox.checked);
+        }
+        updateProgress();
+    });
+
+    if (resetBtn) {
+        resetBtn.addEventListener('click', () => {
+            checkedSet = new Set();
+            saveChecked(checkedSet);
+            render();
+        });
+    }
+
+    render();
+}
